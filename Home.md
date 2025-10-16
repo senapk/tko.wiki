@@ -2,8 +2,25 @@
 
 Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mais simples o início da programação.
 
-Ele está dividido em três seções, cada uma voltada para um sistema específico. Escolha a opção correspondente ao sistema operacional que você está utilizando:
+## Instalando as ferramentas necessárias
 
-- [[Windows 11]]
-- [[Windows 11 com WSL]]
-- [[Ubuntu]]
+- Windows usando WSL (Recomendado)
+  - [wsl](wsl.md)
+  - [vscode](windows_vscode.md)
+  - [vscode integração com wsl](vscode_wsl.md)
+  - [pipx](pipx.md)
+- Windows usando Python Nativo
+  - [vscode](windows_vscode.md)
+  - [git](windows_git.md)
+  - [python](windows_python.md)
+  - [pipx](pipx.md)
+  - [tko](tko.md)
+- Linux (Ubuntu, Arch, Fedora, etc)
+  - [vscode](linux_vscode.md)
+  - [git](linux_git.md)
+  - [pipx](pipx.md)
+  - [tko](tko.md)
+
+## Utilizando o TKO
+
+- [Clonando o seu repositório da disciplina](clonando_repositorio.md)
