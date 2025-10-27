@@ -5,10 +5,10 @@ Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mai
 ## Instalando as ferramentas necessárias
 
 - Windows usando WSL (Recomendado)
-  - [wsl](wsl.md)
-  - [vscode](windows_vscode.md)
-  - [vscode integração com wsl](vscode_wsl.md)
-  - [pipx](pipx.md)
+  - [[wsl]]
+  - [[vscode]]
+  - [[vscode integração com wsl]]
+  - [[pipx]]
 - Windows usando Python Nativo
   - [vscode](windows_vscode.md)
   - [git](windows_git.md)
@@ -21,6 +21,11 @@ Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mai
   - [pipx](pipx.md)
   - [tko](tko.md)
 
-## Utilizando o TKO
+## Para alunos
 
 - [Clonando o seu repositório da disciplina](clonando_repositorio.md)
+
+## Para professores
+
+- [Como integrar o TKO com o GitHub Classroom](github_classroom.md)
+- 

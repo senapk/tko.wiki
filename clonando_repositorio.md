@@ -29,7 +29,7 @@ git clone https://github.com/algumacoisa/rep-git-bloco-a
 cd rep-git-bloco-a 
 
 # cria sua pasta de tarefas do tko
-tko init -f tasks -r poo
+tko init -f tasks -g poo
 
 # abre sua pasta de tarefas
 tko open tasks
