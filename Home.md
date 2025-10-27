@@ -6,26 +6,26 @@ Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mai
 
 - Windows usando WSL (Recomendado)
   - [[wsl]]
-  - [[vscode]]
-  - [[vscode integração com wsl]]
+  - [[windows vscode]]
+  - [[vscode wsl]]
   - [[pipx]]
 - Windows usando Python Nativo
-  - [vscode](windows_vscode.md)
-  - [git](windows_git.md)
-  - [python](windows_python.md)
-  - [pipx](pipx.md)
-  - [tko](tko.md)
+  - [[windows vscode]]
+  - [[windows git]]
+  - [[windows python]]
+  - [[pipx]]
+  - [[tko]]
 - Linux (Ubuntu, Arch, Fedora, etc)
-  - [vscode](linux_vscode.md)
-  - [git](linux_git.md)
-  - [pipx](pipx.md)
-  - [tko](tko.md)
+  - [[linux vscode.md]]
+  - [[linux git.md]]
+  - [[pipx.md]]
+  - [[tko.md]]
 
 ## Para alunos
 
-- [Clonando o seu repositório da disciplina](clonando_repositorio.md)
+- [[clonando_repositorio]]]
 
 ## Para professores
 
-- [Como integrar o TKO com o GitHub Classroom](github_classroom.md)
+- [[github_classroom]]
 - 
