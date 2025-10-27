@@ -16,14 +16,14 @@ Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mai
   - [[pipx]]
   - [[tko]]
 - Linux (Ubuntu, Arch, Fedora, etc)
-  - [[linux vscode.md]]
-  - [[linux git.md]]
-  - [[pipx.md]]
-  - [[tko.md]]
+  - [[linux vscode]]
+  - [[linux git]]
+  - [[pipx]]
+  - [[tko]]
 
 ## Para alunos
 
-- [[clonando_repositorio]]]
+- [[clonando repositorio]]]
 
 ## Para professores
 
