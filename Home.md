@@ -1,4 +1,4 @@
-# Guia de configuração
+# TKO
 
 Este guia ajuda você a configurar o ambiente de desenvolvimento para começar a programar.
 
