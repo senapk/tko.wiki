@@ -79,9 +79,10 @@ Exemplo de estrutura:
 
     task/
     ├─ README.md
-    ├─ .drafts/
+    ├─ .cache/drafts/
     │  ├─ py/draft.py
     │  └─ go/draft.go
+    ├─ local.sh # script opcional para configurações locais
     └─ tests.toml
 
 ### Arquivos
@@ -90,7 +91,7 @@ Exemplo de estrutura:
 Descrição completa do problema, exemplos de entrada e saída e instruções
 da tarefa.
 
-**.drafts/**\
+**.cache/drafts/**\
 Arquivos iniciais fornecidos para o aluno em diferentes linguagens.
 
 **tests.toml**\
