@@ -1,8 +1,4 @@
-# tko-resumo-simples
-
-# tko-resumo-simples
-
-## Visão Geral
+# Visão Geral
 
 O **tko** é uma ferramenta open source para prática de programação que
 funciona no terminal (CLI/TUI) e permite que estudantes resolvam tarefas
