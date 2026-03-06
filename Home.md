@@ -16,6 +16,6 @@ Este guia ajuda você a configurar o ambiente de desenvolvimento para começar a
 
 ## Para professores
 
-- [[github_classroom]]
+- [[github-classroom]]
 - [[estrutura-de-um-repositorio-de-tarefas]]
 - [[Gamificando quests e habilidades]]

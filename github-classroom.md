@@ -1,4 +1,4 @@
-# github_classroom
+# github classroom
 
 - Crie uma turma no GitHub Classroom
 - Crie uma tarefa apontando para um repositório vazio.
