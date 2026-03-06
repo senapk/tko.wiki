@@ -1,6 +1,6 @@
 # Testando a ferramenta sem estar vinculado à uma disciplina de programação
 
-``bash
+```bash
 # cria uma pasta nova para o repositório do tko
 mkdir tko-teste
 cd tko-teste
