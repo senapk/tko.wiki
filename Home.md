@@ -1,31 +1,21 @@
 # Guia de configuração
 
-Este guia foi criado para configurar o ambiente de desenvolvimento, tornando mais simples o início da programação.
+Este guia ajuda você a configurar o ambiente de desenvolvimento para começar a programar.
 
-## Instalando as ferramentas necessárias
+- O que é o tko? [[tko-resumo-simples]]
 
-- Windows usando WSL (Recomendado)
-  - [[wsl]]
-  - [[windows vscode]]
-  - [[vscode wsl]]
-  - [[pipx]]
-- Windows usando Python Nativo
-  - [[windows vscode]]
-  - [[windows git]]
-  - [[windows python]]
-  - [[pipx]]
-  - [[tko]]
-- Linux (Ubuntu, Arch, Fedora, etc)
-  - [[linux vscode]]
-  - [[linux git]]
-  - [[pipx]]
-  - [[tko]]
+## Começando
+
+- [[instalação-e-configuração]]
+- [[alunos/começando]]
 
 ## Para alunos
 
-- [[clonando repositorio]]]
+- [[clonando-repositorio]]
+- [[fazendo-tarefas]]
 
 ## Para professores
 
 - [[github_classroom]]
-- 
+- [[estrutura-de-um-repositorio-de-tarefas]]
+- [[Gamificando quests e habilidades]]

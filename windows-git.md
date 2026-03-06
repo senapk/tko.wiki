@@ -65,7 +65,7 @@ Caso você queira clonar seu repositório remoto para sua máquina local você p
 1. Abra no Github o repositório que você deseja clonar
 2. Copie o endereço do repositório
 
-   ![copiando-endereco](https://github.com/Henriwi-MS/Config-guide/blob/main/Images/copiando-endereco.gif)
+   ![copiando-endereco](Images/copiando-endereco.gif)
 
 3. Execute o seguinte comando em seu terminal com o endereço copiado:
 

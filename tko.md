@@ -18,6 +18,10 @@ Alguns comandos úteis do TKO são:
 
 ```bash
 pipx upgrade tko ## Atualiza o tko para sua versão mais recente 
-tko init --remote [poo || fup || ed] -f pasta ## Inicia um novo repositório
-tko open pasta ## Abre um repositório já criado
+mkdir pasta ## Cria uma pasta nova onde você irá criar o repositório do tko
+cd pasta ## Entra na pasta criada
+tko init ## Inicializa um repositório do tko vazio
+tko remote add fup @fup ## Adiciona o repositório remoto de nome fup para o link padrão do repositório de fup de Quixadá
+tko open ## Abre o repositório interativamente
+## sempre que quiser reabrir seu repositório do tko, basta entrar na pasta do repositório e executar o comando tko open
 ```

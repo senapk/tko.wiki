@@ -8,9 +8,9 @@ O Visual Studio Code (VS Code) é um editor de código fonte utilizado por progr
 2. Execute o instalador
 3. Siga as instruções do instalador
 
-   **Atenção!:** certifique-se de que as duas últimas opções estão marcadas, elas te pouparão muito trabalho no futuro.
+**Atenção!:** certifique-se de que as duas últimas opções estão marcadas, elas te pouparão muito trabalho no futuro.
 
-   ![vsc](Images/VSC.jpg)
+![vsc](Images/VSC.jpg)
 
 4. Reinicie o seu computador
 
