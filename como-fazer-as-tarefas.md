@@ -1,2 +1,0 @@
-# como fazer as tarefas
-

@@ -1,2 +1,0 @@
-# instalação/visão-geral
-
